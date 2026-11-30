@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Umm Duba’a | Online Arabic Classes for the Qur’an, Seerah and Hadith</title>
+  <meta name="description" content="Live one-to-one and small-group Arabic classes for children and adults. Learn to read and understand the Qur’an, Seerah and Hadith.">
+  <!-- Fonts: Amiri for Arabic and display text, Nunito for friendly, readable body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+<!-- ========== HEADER / NAVIGATION ========== -->
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="logo" href="#top" aria-label="Umm Duba’a home">
+      <span class="logo-mark" lang="ar">أُم</span> Umm Duba’a
+    </a>
+    <!-- Nav links; on mobile this collapses into a toggle menu (see script.js) -->
+    <nav id="nav" aria-label="Main">
+      <a href="#courses">Courses</a>
+      <a href="#how">How it works</a>
+      <a href="#why">Why us</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a class="btn small" href="#trial">Free trial class</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ========== HERO: headline + interactive Arabic letter explorer ========== -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Read the Qur’an with confidence. Understand every word.</h1>
+      <p class="lead">Live online Arabic classes for children and adults, taught by qualified teachers. Start with the letters and finish by reading the Qur’an, the Seerah and Hadith in their own language.</p>
+      <div class="cta">
+        <a class="btn" href="#trial">Book a free trial class</a>
+        <a class="btn ghost" href="#courses">Explore courses</a>
+      </div>
+      <ul class="facts">
+        <li><b>1-to-1</b> or small groups</li>
+        <li><b>Ages 5+</b> to adult</li>
+        <li><b>Flexible</b> times, any time zone</li>
+      </ul>
+    </div>
+
+    <!-- Letter explorer: tap a letter to see its name and hear it (Web Speech API) -->
+    <div class="explorer" aria-labelledby="exTitle">
+      <h2 id="exTitle">Try your first lesson</h2>
+      <p class="muted">Tap a letter to hear it.</p>
+      <div class="letter-big" id="letterBig" lang="ar" aria-live="polite">ب</div>
+      <div class="letter-name" id="letterName">Baa</div>
+      <div class="letters" id="letters" role="group" aria-label="Arabic letters"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COURSES: tabs switch between Kids and Adults ========== -->
+<section id="courses" class="section">
+  <div class="wrap">
+    <h2>Courses for every learner</h2>
+    <p class="muted section-sub">Choose a path. Each level has clear goals, homework and a progress report for parents or students.</p>
+
+    <!-- Tabs (behaviour in script.js) -->
+    <div class="tabs" role="tablist" aria-label="Choose learner type">
+      <button class="tab" role="tab" aria-selected="true" data-tab="kids">Children (5 to 15)</button>
+      <button class="tab" role="tab" aria-selected="false" data-tab="adults">Adults</button>
+    </div>
+
+    <!-- Kids panel -->
+    <div class="cards" id="panel-kids" role="tabpanel">
+      <article class="card"><h3>Arabic Letters and Reading</h3><p>Letters, sounds and joining, taught with games and stories until your child reads simple words fluently.</p><small>Level: Beginner</small></article>
+      <article class="card"><h3>Qur’an Reading with Tajweed</h3><p>Correct pronunciation, short surahs and daily du‘a, with gentle correction every lesson.</p><small>Level: Beginner to intermediate</small></article>
+      <article class="card"><h3>Stories of the Prophets</h3><p>Seerah and prophet stories told in simple Arabic and English, with questions and activities.</p><small>Level: All levels</small></article>
+      <article class="card"><h3>40 Hadith for Young Muslims</h3><p>Short, well-known hadith learned by heart, with their meaning and how to practise them.</p><small>Level: Intermediate</small></article>
+    </div>
+
+    <!-- Adults panel (hidden until selected) -->
+    <div class="cards" id="panel-adults" role="tabpanel" hidden>
+      <article class="card"><h3>Read the Qur’an from Zero</h3><p>Start from the alphabet and reach fluent, correct recitation in a structured plan.</p><small>Level: Beginner</small></article>
+      <article class="card"><h3>Understand the Qur’an</h3><p>Core vocabulary and grammar that unlock the most frequent words in the Qur’an.</p><small>Level: Intermediate</small></article>
+      <article class="card"><h3>Seerah and Hadith Studies</h3><p>Study the life of the Prophet ﷺ and key hadith with Arabic text, context and lessons.</p><small>Level: Intermediate to advanced</small></article>
+      <article class="card"><h3>Conversational Arabic</h3><p>Speak and listen in Modern Standard Arabic for travel, family and work.</p><small>Level: All levels</small></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== HOW IT WORKS: a real sequence, so steps are numbered ========== -->
+<section id="how" class="section tint">
+  <div class="wrap">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li><h3>Book a free trial</h3><p>Tell us who is learning and when you are free. It takes one minute.</p></li>
+      <li><h3>Meet your teacher</h3><p>A 30-minute class to check the level and agree on goals.</p></li>
+      <li><h3>Get your plan</h3><p>We build a weekly schedule and a clear path from your level to your goal.</p></li>
+      <li><h3>Learn and track progress</h3><p>Live lessons, recordings, homework and a monthly progress report.</p></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== WHY US ========== -->
+<section id="why" class="section">
+  <div class="wrap why-grid">
+    <div>
+      <h2>Teaching that is patient, structured and personal</h2>
+      <p class="muted">We keep classes small so every learner is heard, corrected and encouraged.</p>
+    </div>
+    <ul class="why-list">
+      <li><b>Qualified teachers.</b> Certified in Tajweed and Arabic, with experience teaching children.</li>
+      <li><b>Safe online classes.</b> Parents can sit in, and female teachers are available on request.</li>
+      <li><b>Lesson recordings.</b> Revise anything you missed, at your own pace.</li>
+      <li><b>Clear progress.</b> Monthly reports show what was learned and what is next.</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ========== PRICING ========== -->
+<section id="pricing" class="section tint">
+  <div class="wrap">
+    <h2>Simple monthly plans</h2>
+    <p class="muted section-sub">Prices shown are examples. Edit them to match your real rates. First class is always free.</p>
+    <div class="plans">
+      <article class="plan"><h3>Group</h3><p class="price">$40<span>/month</span></p><ul><li>2 classes a week</li><li>Up to 4 learners</li><li>Recordings included</li></ul><a class="btn ghost" href="#trial">Start free trial</a></article>
+      <article class="plan featured"><h3>One-to-one</h3><p class="price">$80<span>/month</span></p><ul><li>2 classes a week</li><li>Personal learning plan</li><li>Monthly progress report</li></ul><a class="btn" href="#trial">Start free trial</a></article>
+      <article class="plan"><h3>Family</h3><p class="price">$140<span>/month</span></p><ul><li>Up to 3 learners</li><li>Flexible schedule</li><li>Parent dashboard</li></ul><a class="btn ghost" href="#trial">Start free trial</a></article>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FAQ: native <details> keeps this accessible without JavaScript ========== -->
+<section id="faq" class="section">
+  <div class="wrap narrow">
+    <h2>Questions parents and students ask</h2>
+    <details><summary>My child has never studied Arabic. Is that fine?</summary><p>Yes. Most of our learners start from zero. We begin with letters and sounds and move at your child’s pace.</p></details>
+    <details><summary>What do we need to join a class?</summary><p>A phone, tablet or computer with a camera, a microphone and a stable internet connection.</p></details>
+    <details><summary>Can adults learn if they feel too old to start?</summary><p>Absolutely. Our adult courses are built for busy people, with flexible times and practical goals.</p></details>
+    <details><summary>Can I choose a male or female teacher?</summary><p>Yes. Tell us your preference when you book and we will match you.</p></details>
+    <details><summary>What happens in the free trial?</summary><p>You meet a teacher, we check your level and goals, and you decide whether to continue. There is no obligation.</p></details>
+  </div>
+</section>
+
+<!-- ========== FREE TRIAL FORM ========== -->
+<section id="trial" class="section trial">
+  <div class="wrap trial-grid">
+    <div>
+      <h2>Book your free trial class</h2>
+      <p>Share a few details and we will reply within 24 hours to confirm your class time.</p>
+    </div>
+    <!-- novalidate: validation is handled in script.js for friendlier messages -->
+    <form id="trialForm" novalidate>
+      <label>Full name
+        <input name="name" type="text" autocomplete="name" required>
+        <span class="err" data-for="name"></span>
+      </label>
+      <label>Email
+        <input name="email" type="email" autocomplete="email" required>
+        <span class="err" data-for="email"></span>
+      </label>
+      <label>WhatsApp number (with country code)
+        <input name="phone" type="tel" autocomplete="tel" placeholder="+234 800 000 0000" required>
+        <span class="err" data-for="phone"></span>
+      </label>
+      <label>Who is learning?
+        <select name="learner" required>
+          <option value="">Choose one</option>
+          <option>A child (5 to 15)</option>
+          <option>An adult</option>
+          <option>More than one family member</option>
+        </select>
+        <span class="err" data-for="learner"></span>
+      </label>
+      <label>Main interest
+        <select name="interest" required>
+          <option value="">Choose one</option>
+          <option>Reading the Qur’an</option>
+          <option>Understanding the Qur’an</option>
+          <option>Seerah</option>
+          <option>Hadith</option>
+          <option>Conversational Arabic</option>
+        </select>
+        <span class="err" data-for="interest"></span>
+      </label>
+      <button class="btn" type="submit">Request free class</button>
+      <p id="formMsg" role="status"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- ========== FOOTER ========== -->
+<footer class="site-footer">
+  <div class="wrap foot">
+    <div><a class="logo" href="#top"><span class="logo-mark" lang="ar">أُم</span> Umm Duba’a</a><p>Online Arabic classes for the Qur’an, Seerah and Hadith.</p></div>
+    <div><p>hello@ummdubaa.example<br>WhatsApp: +234 800 000 0000</p></div>
+    <div><p>© <span id="year">2026</span> Umm Duba’a. All rights reserved.</p></div>
+  </div>
+</footer>
+
+</body>
+</html>
